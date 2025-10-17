@@ -49,4 +49,4 @@
 6. Screw the lid onto your vial 
 
 ### EDCL coupling
-0.345 g of 5-chloro-2-hydroxybenzoic acid (2.0 mmol), primary amine (1.0 mmol), and 0.385 g of EDCI × HCl (2.0 mmol) were dissolved in CH2Cl2 (10 mL), and the reaction mixture was stirred at room temperature for 24 h. The solution was concentrated under reduced pressure and purified by silica gel column chromatography.
+0.345 g of 5-chloro-2-hydroxybenzoic acid (2.0 mmol), primary amine (1.0 mmol), and 0.385 g of EDCI × HCl (2.0 mmol) were dissolved in 10 milliliters of dichloromethane, and the reaction mixture was stirred at room temperature for 24 h. The solution was concentrated under reduced pressure and purified by silica gel column chromatography.
