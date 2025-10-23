@@ -49,4 +49,10 @@
 6. Screw the lid onto your vial 
 
 ### EDCL coupling
+Procedure 1# (adapted from [10.3390/biomedicines12071621](https://doi.org/10.3390/biomedicines12071621))
+
 0.345 g of 5-chloro-2-hydroxybenzoic acid (2.0 mmol), primary amine (1.0 mmol), and 0.385 g (2.0 mmol) of 1-Ethyl-3-(3′-dimethylaminopropyl)carbodiimide hydrochloride were dissolved in 10 milliliters of dichloromethane and stirred at room temperature for 24 hours. The reaction mixture was concentrated under reduced pressure and purified by silica gel column chromatography to give the product as a crystalline solid. 
+
+Procedure #2 (adapted from [10.1039/D1MD00206F](https://doi.org/10.1039/D1MD00206F))
+
+5-Chlorosalicylic acid 1 (45 mg, 0.293 mmol) and freebase 1-Ethyl-3-(3-dimethylaminopropyl)carbodiimide (112 mg, 0.586 mmol) were dissolved in tetrahydrofuran (2 mL) at room temperature and stirred for 15 minutes. 4-Azidoaniline 2 (51 mg, 0.299 mmol) was added and the reaction mixture was stirred at rt for 5 hours over which time the solution gradually turned from clear to yellow. The reaction was concentrated under vacuo and dissolved in 12 mL ethyl acetate, washed with 1 M HCl (3 × 5 mL), saturated sodium bicarbonate solution (3 × 5 mL) and brine (3 × 5 mL), dried over anhydrous Na2SO4 and concentrated in vacuo. The crude material was purified using flash chromatography using DCM as a solvent system to afford 3 as a brown solid (61 mg, 73%)
