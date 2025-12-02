@@ -57,5 +57,8 @@ Procedure #2 (adapted from [10.1039/D1MD00206F](https://doi.org/10.1039/D1MD0020
 
 5-Chlorosalicylic acid 1 (45 mg, 0.293 mmol) and freebase 1-Ethyl-3-(3-dimethylaminopropyl)carbodiimide (112 mg, 0.586 mmol) were dissolved in tetrahydrofuran (2 mL) and stirred at ambient temperature for 15 minutes. 4-Azidoaniline 2 (51 mg, 0.299 mmol) was added to the reaction vessel and the reaction mixture was stirred at ambient temperature for 5 hours over which time the solution gradually turned from clear to yellow. The reaction mixture was concentrated using a rotary evaporator and the concentrate dissolved in 12 mL ethyl acetate, washed with 1 M HCl (3 × 5 mL), saturated sodium bicarbonate solution (3 × 5 mL) and brine (3 × 5 mL), dried over anhydrous Na2SO4 and then dried in a rotary evaporator. This crude material was purified using flash chromatography using DCM as the solvent to afford 3 as a brown solid (61 mg, 73%)
 
-### Acetylation (adapted from https://pmc.ncbi.nlm.nih.gov/articles/PMC6149344/)
+### Acetylation 
+
+Protocol adapted from https://pmc.ncbi.nlm.nih.gov/articles/PMC6149344/
+
 The N-aryl substituted 2-hydroxybenzamide (5 mmol) was dissolved in sodium hydroxide solution (50 mmol in 80 mL distilled water). The solution was cooled in water-ice mixture and acetic anhydride (55 mmol) was added. The mixture was stirred for 30 min at the same temperature. The precipitate was collected by filtration, washed with cold distilled water and dried under vacuum at room temperature. The crude product was purified by crystallization from ethyl acetate-hexane.
