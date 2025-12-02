@@ -61,4 +61,4 @@ Procedure #2 (adapted from [10.1039/D1MD00206F](https://doi.org/10.1039/D1MD0020
 
 Protocol adapted from https://pmc.ncbi.nlm.nih.gov/articles/PMC6149344/
 
-The N-aryl substituted 2-hydroxybenzamide (5 mmol) was dissolved in sodium hydroxide solution (50 mmol in 80 mL distilled water). The solution was cooled in water-ice mixture and acetic anhydride (55 mmol) was added. The mixture was stirred for 30 min at the same temperature. The precipitate was collected by filtration, washed with cold distilled water and dried under vacuum at room temperature. The crude product was purified by crystallization from ethyl acetate-hexane.
+The N-aryl substituted 2-hydroxybenzamide (5 mmol) was dissolved in sodium hydroxide solution (50 mmol NaOH in 80 mL distilled water). The solution was cooled in an ice water bath and acetic anhydride (55 mmol) was added. The mixture was then stirred for 30 min without removing the reaction vessel from the ice water bath. The precipitate was collected by filtration, washed with cold distilled water and dried under vacuum at room temperature. The crude product was purified by crystallization from ethyl acetate-hexane.
