@@ -32,7 +32,7 @@
 12. Loosely cap your vial.
 
 ### HBTU coupling
-**WARNING: HBTU is a sensitiser. Gloves MUST be worn at all times at the fumehood and then disposed/replaced immediately in the waste bins provided within the fumehoods.**
+**WARNING: HBTU is a skin sensitiser. Gloves MUST be worn at all times at the fumehood and then disposed/replaced immediately in the waste bins provided within the fumehoods.**
 1. Clamped in your fumehood is a glass vial with pre-weighed 0.5 g of Hexafluorophosphate Benzotriazole Tetramethyl Uronium (HBTU). This vial is NEVER to be removed from the fumehood under any circumstances!
 2. Weigh out 200 mg of 2-methoxybenzoic acid 1 into a weigh boat and add it to your glass vial.
 3. Weigh out 200 mg of 2,5-dimethoxyaniline 2 into a weigh boat and add this to your glass vial.
