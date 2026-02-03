@@ -1,7 +1,7 @@
 ## Lead identification 
 
 
-Screening of the [Oncode drug repurposing library](https://www.oncodeinstitute.nl/drug-repurposing-programme) identified the compound [IMD-0354](https://doi.org/10.1093/jac/dkaf369) as having good activity against *M. mycetomatis*. [1] It was then noted that other salicylanilides had shown activity in past screenings, including the World Health Organzation essential medicine [niclosamide](https://doi.org/10.3390/molecules26134005) (used to kill tapeworms), MMV665807 from the Medicines for Malaria Venture Open Source Box and [MMV687807](https://doi.org/10.1371/journal.pntd.0006437) from the Medicines for Malaria Venture Pathogen Box. [2] and [3] 
+Screening of the [Oncode drug repurposing library](https://www.oncodeinstitute.nl/drug-repurposing-programme) identified the compound [IMD-0354](https://doi.org/10.1093/jac/dkaf369) as having good activity against *M. mycetomatis*. [1] It was then noted that other salicylanilides had shown activity in past screenings, including the World Health Organization essential medicine [niclosamide](https://doi.org/10.3390/molecules26134005) (used to kill tapeworms), MMV665807 from the Medicines for Malaria Venture Open Source Box and [MMV687807](https://doi.org/10.1371/journal.pntd.0006437) from the Medicines for Malaria Venture Pathogen Box. [2] and [3] 
 
 <img width="1000" alt="2026-01-26 Series 7 - lead compounds with potency" src="https://github.com/user-attachments/assets/4c512fca-e384-4935-bd25-214d2157a77d">
 
