@@ -8,6 +8,8 @@
 
 # Background 
 
+[[About MycetOS]]
+
 [[Series 7 origin]]
 
 # Chemistry
