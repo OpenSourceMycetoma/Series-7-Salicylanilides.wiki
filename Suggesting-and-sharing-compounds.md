@@ -72,7 +72,7 @@
 - structures
 - molecular weights 
  
-7. If you are not able to edit the Wiki yourself, add the tag "_Move to Wiki_". If you are able to edit the Wiki, simply add your compounds to the [All compounds made to date](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/wiki/All-Compounds-Made-To-Date) page. 
+7. If you are not able to edit the Wiki yourself, add the tag "_Move to Wiki_". If you are able to edit the Wiki, please add your compounds. 
 
 ### Example
 
