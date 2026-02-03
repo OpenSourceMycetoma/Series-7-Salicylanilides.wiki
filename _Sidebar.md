@@ -18,6 +18,8 @@
 
 # Screening results and SAR
 
+[Screening process](https://github.com/OpenSourceMycetoma/General-Start-Here/wiki/Protocols-and-processes)
+
 [[Structure‐Activity Relationships]]
 
 # Sources of data 
