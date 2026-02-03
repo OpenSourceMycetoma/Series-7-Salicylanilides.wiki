@@ -6,7 +6,7 @@ Screening of the [Oncode drug repurposing library](https://www.oncodeinstitute.n
 
 ## Notre Dame compound library
 
-A small library of structurally similar compounds was kindly provided by Dr Melander of the University of Notre Dame, Indiana. Many of these compounds showed good activity against *M. mycetomatis* (data available in the [masterlist](https://docs.google.com/spreadsheets/d/1YhK-3i2KwuVabo1GbZSgVjAUbavEICCMKi5v-EhNq80/edit?gid=954203120#gid=954203120&fvid=1572076839), compounds MYOS817-850), and there are multiple interesting angles of SAR to explore. 
+A small library of structurally similar compounds was kindly provided by Dr Melander of the University of Notre Dame, Indiana. Many of these compounds showed good activity against *M. mycetomatis*, with testing data available in the [masterlist](https://docs.google.com/spreadsheets/d/1YhK-3i2KwuVabo1GbZSgVjAUbavEICCMKi5v-EhNq80/edit?gid=954203120#gid=954203120&fvid=1572076839) (compounds MYOS817-850).
 
 Dr Melander and colleagues have previously reported on these compounds as [potentiators of colistin](https://doi.org/10.1021/acsinfecdis.1c00463) against Gram-negative bacteria. [4]
 
