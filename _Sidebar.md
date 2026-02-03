@@ -1,3 +1,11 @@
+# How to use this site
+
+[[How to use GitHub]]
+
+[[Suggesting and sharing compounds]]
+
+[[Updating the masterlist]]
+
 # Background 
 
 [[Series 7 origin]]
