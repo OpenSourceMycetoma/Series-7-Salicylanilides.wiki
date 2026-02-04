@@ -1,12 +1,25 @@
-## Condensed version
-![2026-01-26 Series 7 - Compounds with meta-Cl](https://github.com/user-attachments/assets/0959a59e-bafb-4864-a8b4-9f9b38e08885)
+**Updated 06.01.2026**
+- Added structures of new compounds sent for testing to Condensed chart (MYOS876, 877, 901-906)
+
+## Understanding these figures 
+
+The structures of all the compounds that have been made so far for Series 2 are shown in **black**. Any compounds that are currently being synthesised are shown in **blue**. 
+
+Where available, IC50 data is provided. If no data is provided, it is because the compound has not yet been tested.
+
+## Alterations to RHS only
+![2026-02-03 Series 7 - RHS ring substitutions](https://github.com/user-attachments/assets/82d76ff4-01dd-4dc0-88f3-1e38a6fd5505)
 
 
-## Overview:
+## Alterations to both rings 
+![2026-01-26 Series 7 - Compounds with meta-Cl](https://github.com/user-attachments/assets/fbc92e97-652a-4ef1-9862-e4f87791a442)
 
-![2025-10-30 Series 7 SAR full](https://github.com/user-attachments/assets/aa8a24c0-34ac-4714-b02f-b43da4b341ea)
+
+## Comparison to benzimidazoles 
+
+![2026-02-03 - Series 7 benzimidazoles](https://github.com/user-attachments/assets/4f67c512-649a-4352-a221-836f8af70f71)
 
 
 ## ChemDraw files:
-[2025-10-30 Series 7 SAR full.zip](https://github.com/user-attachments/files/23222449/2025-10-30.Series.7.SAR.full.zip)
-[2026-01-26 Series 7 - Compounds with meta-Cl.zip](https://github.com/user-attachments/files/24859058/2026-01-26.Series.7.-.Compounds.with.meta-Cl.zip)
+
+[2026-02-03 - Series 7 SAR (IC50).zip](https://github.com/user-attachments/files/25069659/2026-02-03.-.Series.7.SAR.IC50.zip)
