@@ -8,7 +8,7 @@
 
 # Background 
 
-[[About MycetOS]]
+[About MycetOS](https://github.com/OpenSourceMycetoma/General-Start-Here)
 
 [[Series 7 origin]]
 
