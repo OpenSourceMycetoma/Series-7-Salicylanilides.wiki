@@ -1,11 +1,13 @@
-**Updated 06.01.2026**
-- Added structures of new compounds sent for testing to Condensed chart (MYOS876, 877, 901-906)
+**Updated 04.02.2026**
+- Re-organised all structures into four charts
 
 ## Understanding these figures 
 
 The structures of all the compounds that have been made so far for Series 2 are shown in **black**. Any compounds that are currently being synthesised are shown in **blue**. 
 
 Where available, IC50 data is provided. If no data is provided, it is because the compound has not yet been tested.
+
+**Note that some compounds may appear in multiple figures. **
 
 ## Alterations to RHS only
 ![2026-02-03 Series 7 - RHS ring substitutions](https://github.com/user-attachments/assets/82d76ff4-01dd-4dc0-88f3-1e38a6fd5505)
