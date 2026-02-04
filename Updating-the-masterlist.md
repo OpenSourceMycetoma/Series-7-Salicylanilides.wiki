@@ -1,6 +1,8 @@
 ## General guidelines 
 
-The [masterlist](https://docs.google.com/spreadsheets/d/1YhK-3i2KwuVabo1GbZSgVjAUbavEICCMKi5v-EhNq80/edit?gid=954203120#gid=954203120&fvid=1572076839) is the simplest way that MycetOS shares data on compounds being screened against *M. mycetomatis*. Anyone is welcome to add data, but please follow the rules outlined below:
+The [masterlist](https://docs.google.com/spreadsheets/d/1YhK-3i2KwuVabo1GbZSgVjAUbavEICCMKi5v-EhNq80/edit?gid=954203120#gid=954203120&fvid=1572076839) is the simplest way that MycetOS shares data on compounds being screened against *M. mycetomatis*. 
+
+Anyone is welcome to add data, but please follow the rules outlined below:
 
 - Make sure to add compounds to the MyOS compounds tab (normally the default screen).
 - Always add compounds using the lowest available MYOS codes!
@@ -8,6 +10,8 @@ The [masterlist](https://docs.google.com/spreadsheets/d/1YhK-3i2KwuVabo1GbZSgVjA
 - Include **at least** the SMILES or chemical name for your compounds to ensure there is no ambiguity. More data is always better, though!
 - Do not delete any data added by another user without consulting the broader group. If you think there is an error, e.g. duplication, highlight the relevant info and add a comment, and if possible mention it on GitHub or at a meeting. 
 - When new screening data is uploaded, the relevant lines will be highlighted in **yellow**. The highlight should be removed once the data has been processed / incorporated into more permanent forms, e.g. added to the SAR charts on the Wiki. 
+
+*If possible, make updates while signed into a google account - this makes it easier to trace what's going on if something does go wrong!*
 
 ## Naming conventions for MYOS codes 
 
