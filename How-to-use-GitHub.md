@@ -1,4 +1,4 @@
-# What is GitHub and why are we using it?
+# Why use GitHub?
 
 GitHub is a web-based graphical interface that allows its users to interact with Git, an open source version control system.
 
@@ -7,7 +7,6 @@ A number of the underlying principles of how GitHub works are extremely useful i
 GitHub provides a central location to systematically store all information, experimental methods and data, as well as share ideas, discuss and plan.
 
 # The basics 
-
 You do need a GitHub account to be able to comment or make edits (though you can read content without one). It's free to make an account - all you need is an email address. 
 
 Once you have your GitHub account set up, you can start creating issues, contributing to other public issues, building wikis and even making your own repositories. 
@@ -22,7 +21,7 @@ Each repository has its own *Issues*, *Wiki* and *Code*. We generally use *Issue
 
 <img width="622" height="388" alt="image" src="https://github.com/user-attachments/assets/811f126c-2c0e-4222-8f52-3dfb040a4538" />
 
-*GitHub as an open electronic laboratory notebook for real-time sharing of knowledge and collaboration, Digital Discovery, 2023*
+*from GitHub as an open electronic laboratory notebook for real-time sharing of knowledge and collaboration, Digital Discovery, 2023*
 
 [This paper](https://doi.org/10.1039/d3dd00032j) specifically discusses how GitHub can be used as an ELN. 
 
