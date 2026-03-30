@@ -1,0 +1,1 @@
+The mechanism of action of series 7 has not been fully validated, but disruption of fungal mitochondrial function possibly through inhibition of respiratory complex II (SDH) has been proposed as a mechanism of action due to the structural similarity of niclosamide to known SDHI fungicides such as flutolanil. 
