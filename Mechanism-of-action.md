@@ -1,3 +1,3 @@
-The mechanism of action of series 7 has not been fully validated, but disruption of fungal mitochondrial function through inhibition of respiratory complex II (SDH) has been proposed as a mechanism of action due to the structural similarity of MMV665807 to the first-generation SDHI fungicide benodanil.
+The mechanism of action for this series of compounds has not been fully validated. However, it is proposed that these compounds disrupt fungal mitochondrial function by inhibiting respiratory complex II (SDH), based on the structural similarity of MMV665807 to benodanil, a first-generation SDHI agricultural fungicide. Nevertheless, since benodanil was tested and found to be inactive against _Madurella mycetomatis_, it is likely that other protein targets are involved in the mechanism of action of this compound series.
 
 <img width="656" height="300" alt="SDHI" src="https://github.com/user-attachments/assets/b5aa00ab-94d9-4998-a9f0-5cde500ba91b" />
