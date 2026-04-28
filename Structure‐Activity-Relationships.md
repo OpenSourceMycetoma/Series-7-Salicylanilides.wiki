@@ -11,12 +11,11 @@ Where available, IC50 data is provided. If no data is provided, it is because th
 **Note that some compounds may appear in multiple figures. **
 
 ## Alterations to RHS only
-<img width="2137" height="1234" alt="2026-04-28 Series 7 - RHS ring substitutions" src="https://github.com/user-attachments/assets/27b42182-9ee8-4335-a4db-ab3475cf5fa8" />
-
+<img width="2137" alt="2026-04-28 Series 7 - RHS ring substitutions" src="https://github.com/user-attachments/assets/27b42182-9ee8-4335-a4db-ab3475cf5fa8" />
 
 ## Alterations to both rings 
 
-<img width="2758" height="2615" alt="2026-04-28 Series 7 - Compounds with meta-Cl expanded" src="https://github.com/user-attachments/assets/ba030b19-8522-43f3-98dc-3e8e7efe6bcf" />
+<img width="2758" alt="2026-04-28 Series 7 - Compounds with meta-Cl expanded" src="https://github.com/user-attachments/assets/ba030b19-8522-43f3-98dc-3e8e7efe6bcf" />
 
 ## Comparison to benzimidazoles 
 
